@@ -2,7 +2,11 @@
 
 Horario del 32 Manga Barcelona (5–8 dic 2026) organizado por franjas horarias.
 Cada persona escribe su nombre, elige **una actividad por fila** y pulsa *Enviar*;
-en la pestaña **Respuestas** se ve qué ha elegido cada uno a cada hora.
+en la pestaña **Respuestas** se ve qué ha elegido cada uno a cada hora, y en **Juntar**
+cuándo estáis todos libres a la vez y en qué actividades coincidís.
+
+Al enviar por primera vez, la página da un **código de edición** de 6 caracteres: con él
+se puede editar ese plan desde otro móvil u ordenador (Respuestas → ✏️ Editar).
 
 **Web:** https://manga-barcelona-horario.vercel.app
 
@@ -11,7 +15,7 @@ en la pestaña **Respuestas** se ve qué ha elegido cada uno a cada hora.
 - `index.html` + `app.js`: la página, en React (cargado desde CDN, sin paso de build).
 - `programa.js`: todas las actividades, extraídas de la *Guía Completa de Programación* (PDF).
 - `api/votes.js`: función serverless de Vercel que guarda las respuestas en Redis (Upstash).
-  - Cada navegador genera un identificador secreto, así nadie puede pisar ni borrar el plan de otro con el mismo nombre.
+  - Un plan solo lo cambia o borra el navegador que lo creó (guarda un identificador secreto) o quien tenga su código de edición.
 - `dev-server.mjs`: servidor para probar en local con una base de datos en memoria.
 
 ## Probar en local

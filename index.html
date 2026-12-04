@@ -86,8 +86,50 @@ label.chk{display:flex;align-items:center;gap:6px;height:44px;padding:0 12px;bor
 .res td b{display:block;line-height:1.25}
 .res td small{color:var(--mute)}
 .res td.same{background:var(--redbg)}
-.res .x{all:unset;cursor:pointer;margin-left:6px;opacity:.7;padding:4px}
+.res .ed{all:unset;cursor:pointer;display:block;margin-top:4px;font-size:12px;font-weight:500;opacity:.85;padding:2px 0}
+.res .ed:hover{opacity:1;text-decoration:underline}
+.res .ed:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .note{font-size:13px;color:var(--mute);margin:10px 0 0}
+.who .me{font-size:15px;flex:0 1 auto}
+.who code{font:700 15px ui-monospace,Consolas,monospace;background:var(--redbg);color:var(--red);padding:2px 7px;border-radius:6px;letter-spacing:.08em}
+/* Juntar */
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px}
+.chips .lbl{font-weight:700;margin-right:4px}
+.chip{display:flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:2px solid var(--line);border-radius:999px;background:var(--paper);cursor:pointer;font-weight:700;color:var(--mute)}
+.chip.on{border-color:var(--ink);color:var(--ink)}
+.chip input{accent-color:var(--red)}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-bottom:12px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.box.free{border-left:6px solid var(--ok)}.box.both{border-left:6px solid var(--red)}
+.box h3{margin:0 0 6px;font-size:16px}
+.box ul{margin:0;padding:0;list-style:none}
+.box li{padding:4px 0;border-top:1px solid var(--line);font-size:14px}
+.box li:first-child{border-top:0}
+.box li b{white-space:nowrap}
+.box small,.box p{color:var(--mute);font-size:13px;margin:0}
+.gwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+.gantt{display:grid;position:relative}
+.gh{grid-row:1;position:sticky;top:0;z-index:3;background:var(--head);color:#fff;font-weight:700;font-size:13px;padding:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gh.grp{background:var(--red)}
+.gl{border-top:1px dashed var(--line);z-index:0}
+.gl.hr{border-top:1px solid var(--line)}
+.gt{font:400 13px/1 "Dela Gothic One",sans-serif;padding:3px 6px;color:var(--mute);z-index:1}
+.gb{z-index:2;margin:1px 3px;border-radius:7px;padding:3px 7px 3px 9px;overflow:hidden;background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--k,var(--line));font-size:12px;line-height:1.2;min-height:0}
+.gb b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gb small{display:block;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gb.gshared{background:var(--redbg);border-color:var(--red);border-left-color:var(--red)}
+.gb.gshift{margin-left:40%;box-shadow:-3px 0 0 var(--paper)}
+.gb.gfree{background:light-dark(#dcfce7,#0f2a19);border-color:var(--ok);border-left-color:var(--ok);color:light-dark(#14532d,#bbf7d0)}
+.gb.gboth{background:var(--red);border-color:var(--red);color:#fff}
+.gb.gboth small{color:#fff;opacity:.9}
+/* Diálogo del código */
+.dlg-bg{position:fixed;inset:0;z-index:20;background:#0008;display:grid;place-items:center;padding:16px}
+.dlg{background:var(--paper);color:var(--ink);border-radius:16px;padding:20px;max-width:420px;width:100%;box-shadow:0 20px 60px #0006}
+.dlg h2{font:400 22px/1.15 "Dela Gothic One",sans-serif;margin:0 0 8px}
+.dlg p{margin:0 0 10px;font-size:15px}
+.dlg input{width:100%;font:700 22px ui-monospace,Consolas,monospace;letter-spacing:.15em;text-transform:uppercase;height:52px;border:2px solid var(--ink);border-radius:10px;padding:0 12px;background:var(--bg);color:var(--ink)}
+.dlg .err{color:var(--red);font-weight:700;margin:8px 0 0}
+.dlg .acts{display:flex;justify-content:flex-end;gap:8px;margin-top:12px}
 @media(max-width:760px){
  .f{margin-left:0}
  .grid{max-height:none;overflow:visible;border:0;background:none}
