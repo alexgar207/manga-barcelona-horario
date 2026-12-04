@@ -4,6 +4,8 @@ Horario del 32 Manga Barcelona (5–8 dic 2026) organizado por franjas horarias.
 Cada persona escribe su nombre, elige **una actividad por fila** y pulsa *Enviar*;
 en la pestaña **Respuestas** se ve qué ha elegido cada uno a cada hora.
 
+**Web:** https://manga-barcelona-horario.vercel.app
+
 ## Cómo está hecho
 
 - `index.html` + `app.js`: la página, en React (cargado desde CDN, sin paso de build).
