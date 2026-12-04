@@ -1,0 +1,10 @@
+{
+  "name": "manga-barcelona-horario",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Horario de Manga Barcelona 2026 por franjas: cada persona elige una actividad por hora y se guarda para el grupo.",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev-server.mjs"
+  }
+}
